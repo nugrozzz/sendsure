@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SendSure — 50 USDC to JUP6…TaV4</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 24px 16px; background: #f4f5f3;
+         font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         color: #1a1d1a; }
+  .card { max-width: 460px; margin: 0 auto; background: #fff; border-radius: 20px;
+           box-shadow: 0 8px 32px rgba(0,0,0,.10); overflow: hidden; }
+  .head { padding: 20px 24px 4px; display: flex; align-items: center; gap: 10px; }
+  .logo { width: 34px; height: 34px; border-radius: 10px; background: #0b7a55;
+           color: #fff; font-size: 19px; display: flex; align-items: center;
+           justify-content: center; font-weight: 700; }
+  .brand { font-size: 20px; font-weight: 700; letter-spacing: -.02em; }
+  .tag { font-size: 13px; color: #6b726b; }
+  .banner { margin: 16px 24px 0; padding: 14px 16px; border-radius: 14px;
+             background: #fdecea; color: #b3261e; font-weight: 650;
+             font-size: 16px; display: flex; gap: 10px; align-items: baseline; }
+  .banner .icon { font-size: 18px; }
+  .amount { text-align: center; padding: 22px 24px 6px; }
+  .amount .big { font-size: 40px; font-weight: 750; letter-spacing: -.03em; }
+  .amount .fiat { font-size: 17px; color: #6b726b; }
+  .rows { padding: 14px 24px 4px; }
+  .row { display: flex; justify-content: space-between; gap: 18px;
+          padding: 10px 0; border-top: 1px solid #eceeec; }
+  .row .k { color: #6b726b; font-size: 14px; white-space: nowrap; }
+  .row .v { text-align: right; font-size: 15px; word-break: break-all; }
+  .addr { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+  .sub { color: #6b726b; font-size: 13px; }
+  .fiat { color: #6b726b; }
+  .warn, .note { margin: 12px 24px 0; padding: 12px 14px; border-radius: 12px;
+                  background: #fafafa; border-left: 4px solid #ccc;
+                  display: flex; gap: 10px; }
+  .note { border-left-color: #c9cdc9; }
+  .warn p, .note p { margin: 0; font-size: 14.5px; line-height: 1.45; }
+  .warn-icon { font-weight: 800; }
+  .qr { display: flex; justify-content: center; padding: 20px 24px 4px; }
+  .no-qr { text-align: center; font-size: 64px; color: #b3261e; padding: 18px 0 0; }
+  .qr-caption { text-align: center; color: #6b726b; font-size: 13.5px;
+                 line-height: 1.5; padding: 6px 28px 0; word-break: break-all; }
+  .qr-caption a { color: #0b7a55; }
+  .foot { padding: 18px 24px 22px; text-align: center; color: #8a908a;
+           font-size: 12.5px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <div class="logo">✓</div>
+    <div>
+      <div class="brand">SendSure</div>
+      <div class="tag">Check before you send</div>
+    </div>
+  </div>
+  <div class="banner"><span class="icon">✕</span>
+    <span>Do not send. Something is wrong with this address.</span></div>
+  <div class="amount">
+    <div class="big">50 USDC</div>
+    <div class="fiat">≈ $49.99</div>
+  </div>
+  <div class="rows">
+<div class="row"><div class="k">To</div><div class="v"><span class="addr">JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4</span><div class="sub">the Jupiter swap program</div></div></div>
+<div class="row"><div class="k">Token</div><div class="v">USDC <span class="sub">— USD Coin</span></div></div>
+<div class="row"><div class="k">You send</div><div class="v">50 USDC <span class="fiat">≈ $49.99</span></div></div>
+<div class="row"><div class="k">They receive</div><div class="v">— do not send</div></div>
+  </div>
+<div class="warn" style="border-left-color:#b3261e"><span class="warn-icon" style="color:#b3261e">✕</span><p>STOP — this is the Jupiter swap program, not a person&#x27;s wallet. Money sent to a program address is usually gone for good. You almost certainly pasted the wrong address.</p></div>
+<div class="note"><span class="warn-icon">i</span><p>No transfer fee on USDC — the full amount arrives.</p></div>
+
+    <div class="no-qr">✕</div>
+    <p class="qr-caption">No payment QR code for a dangerous address.<br>
+    Fix the address and run SendSure again.</p>
+  <div class="foot">
+    Checked 11 Dec 2026 15:20 UTC · Prices by <a href="https://www.coingecko.com">CoinGecko</a><br>
+    SendSure is read-only — it cannot move money or ask for your keys.
+    Your wallet app does the sending.
+  </div>
+</div>
+</body>
+</html>

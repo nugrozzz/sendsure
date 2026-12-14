@@ -1,0 +1,26 @@
+$ python3 sendsure.py check 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM --token USDC --amount 50 --fiat IDR --card samples/card-usdc-50.html
+
+────────────────────────────────────────────────────────────────────
+  SendSure — check before you send
+────────────────────────────────────────────────────────────────────
+  ✓  Looks good — this send checks out.
+
+  To:        9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM
+             (a normal Solana wallet)
+  Token:     USDC — USD Coin
+  You send:  50 USDC   ≈ Rp919.725
+  Arrives:   50 USDC (full amount)
+
+  i  This wallet already holds USDC — no account-creation
+     cost.
+
+  i  No transfer fee on USDC — the full amount arrives.
+
+  Solana Pay link (open it in a Solana wallet app, or
+  scan the QR code on the HTML card):
+    solana:9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM?amount=50&spl-token=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&label=SendSure&message=Sending%2050%20USDC
+
+  Checked 11 Dec 2026 15:19 UTC · read-only: SendSure cannot move money · Prices by CoinGecko
+────────────────────────────────────────────────────────────────────
+
+Shareable card saved to samples/card-usdc-50.html — open it in a browser, or send the file to the recipient so they can confirm the address and amount.

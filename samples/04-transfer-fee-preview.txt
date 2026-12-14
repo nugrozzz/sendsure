@@ -1,0 +1,31 @@
+$ python3 sendsure.py check 9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM --token HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR --amount 1000 --card samples/card-fee-token.html
+
+────────────────────────────────────────────────────────────────────
+  SendSure — check before you send
+────────────────────────────────────────────────────────────────────
+  !  You can send this, but read the notes first.
+
+  To:        9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM
+             (a normal Solana wallet)
+  Token:     ZCAT — Anonymous Cat
+  You send:  1,000 ZCAT   ≈ $16.3
+  Fee:       30 ZCAT (taken by the token itself)
+  Arrives:   970 ZCAT   ≈ $15.81
+
+  !  This token takes a 3% fee on every transfer. You send
+     1,000 ZCAT, the fee is 30 ZCAT, and 970 ZCAT actually
+     arrives. Make sure that's the deal you meant.
+
+  i  First time receiving ZCAT: this wallet doesn't have a
+     ZCAT account yet, so your wallet will create one. That
+     costs a one-time ~0.000754 SOL account deposit on top of
+     the send — normal, and only the first time.
+
+  Solana Pay link (open it in a Solana wallet app, or
+  scan the QR code on the HTML card):
+    solana:9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM?amount=1000&spl-token=HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR&label=SendSure&message=Sending%201%2C000%20ZCAT
+
+  Checked 11 Dec 2026 15:20 UTC · read-only: SendSure cannot move money · Prices by CoinGecko
+────────────────────────────────────────────────────────────────────
+
+Shareable card saved to samples/card-fee-token.html — open it in a browser, or send the file to the recipient so they can confirm the address and amount.

@@ -1,0 +1,25 @@
+$ python3 sendsure.py check Fh8x7S8vxbhh47nrw2JeJKNfBzRKgQuGGwnSRB98beTG --token SOL --amount 0.5 --fiat IDR --no-card
+
+────────────────────────────────────────────────────────────────────
+  SendSure — check before you send
+────────────────────────────────────────────────────────────────────
+  !  You can send this, but read the notes first.
+
+  To:        Fh8x7S8vxbhh47nrw2JeJKNfBzRKgQuGGwnSRB98beTG
+             (a brand-new address (never used before))
+  Token:     SOL — Solana
+  You send:  0.5 SOL   ≈ Rp516.419
+  Arrives:   0.5 SOL (full amount)
+
+  !  This address has never been used on Solana. That can be
+     completely fine — everyone's first receive looks like
+     this — but it also means a typo would send your money to
+     nobody. Compare every character with the address the
+     recipient gave you.
+
+  Solana Pay link (open it in a Solana wallet app, or
+  scan the QR code on the HTML card):
+    solana:Fh8x7S8vxbhh47nrw2JeJKNfBzRKgQuGGwnSRB98beTG?amount=0.5&label=SendSure&message=Sending%200.5%20SOL
+
+  Checked 11 Dec 2026 15:20 UTC · read-only: SendSure cannot move money · Prices by CoinGecko
+────────────────────────────────────────────────────────────────────

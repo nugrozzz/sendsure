@@ -1,0 +1,26 @@
+$ python3 sendsure.py check JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4 --token USDC --amount 50 --card samples/card-stop-program.html
+
+────────────────────────────────────────────────────────────────────
+  SendSure — check before you send
+────────────────────────────────────────────────────────────────────
+  ✕  Do not send. Something is wrong with this address.
+
+  To:        JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4
+             (the Jupiter swap program)
+  Token:     USDC — USD Coin
+  You send:  50 USDC   ≈ $49.99
+  Arrives:   — do not send (see below)
+
+  ✕  STOP — this is the Jupiter swap program, not a person's
+     wallet. Money sent to a program address is usually gone
+     for good. You almost certainly pasted the wrong address.
+
+  i  No transfer fee on USDC — the full amount arrives.
+
+  SendSure won't make a payment link or QR code for a
+  dangerous address. Fix the address and check again.
+
+  Checked 11 Dec 2026 15:20 UTC · read-only: SendSure cannot move money · Prices by CoinGecko
+────────────────────────────────────────────────────────────────────
+
+Shareable card saved to samples/card-stop-program.html — open it in a browser, or send the file to the recipient so they can confirm the address and amount.

@@ -1,0 +1,25 @@
+$ python3 sendsure.py check FGETo8T8wMcN2wCjav8VK6eh3dLk63evNDPxzLSJra8B --token BONK --amount 100000 --no-card
+
+────────────────────────────────────────────────────────────────────
+  SendSure — check before you send
+────────────────────────────────────────────────────────────────────
+  ✕  Do not send. Something is wrong with this address.
+
+  To:        FGETo8T8wMcN2wCjav8VK6eh3dLk63evNDPxzLSJra8B
+             (a USDC token account belonging to wallet 9WzD…AWWM)
+  Token:     BONK — Bonk
+  You send:  100,000 BONK   ≈ $0.18
+  Arrives:   — do not send (see below)
+
+  ✕  STOP — this account can only hold USDC, but you're
+     sending BONK. Your wallet would probably reject it, but
+     don't risk it. Send to the owner's wallet instead:
+     9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM
+
+  i  No transfer fee on BONK — the full amount arrives.
+
+  SendSure won't make a payment link or QR code for a
+  dangerous address. Fix the address and check again.
+
+  Checked 11 Dec 2026 15:20 UTC · read-only: SendSure cannot move money · Price via DexScreener
+────────────────────────────────────────────────────────────────────

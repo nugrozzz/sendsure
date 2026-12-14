@@ -1,0 +1,9 @@
+$ python3 sendsure.py confirm 4JR5e2XcjJEPFkg6Tkb3yGfuucvDrLuEjJrc2ccrthx7npWDbDWwaTcGc3MAmYAsZkviSSJkgbxccmRPnGBpFUtH
+
+✓  Done — this transaction succeeded on 10 Dec 2026 at 18:17 UTC (01:17 WIB).
+
+What moved:
+  • wallet JBzo…faG5 sent 0.001001 USDC to wallet 9WzD…AWWM
+
+Network fee: 0.00001 SOL (≈ $0.0006) — paid by the sender's wallet.
+Prices by CoinGecko.
